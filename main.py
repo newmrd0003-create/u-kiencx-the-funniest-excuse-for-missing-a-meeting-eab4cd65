@@ -1,4 +1,4 @@
-"""Write the funniest believable excuse for forgetting an important meeting."""
+"""Write one funny, believable excuse for forgetting an important meeting."""
 
 LINE = "Sorry, I was so prepared for the meeting that I rehearsed it alone, applauded myself, and left."
 
